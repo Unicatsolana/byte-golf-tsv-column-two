@@ -1,0 +1,1 @@
+let{readFileSync:r,readdirSync:d,writeFileSync:w}=require("fs"),i=d("/input")[0],a=(r("/input/"+i)+"").split`\n`,t=x=>x.split`\t`[1].replace(/\d+/g,m=>m.padStart(99,0));a.pop();w("/output/"+i.slice(0,-2)+"out",a.sort((a,b)=>(a=t(a),b=t(b),(a>b)-(a<b))).join`\n`+"\n")
